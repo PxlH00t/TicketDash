@@ -2,17 +2,17 @@
   "racers": [
     {
       "name": "Peter",
-      "tickets": 1389,
+      "tickets": 1406,
       "image": "./imgs/peter.jpg"
     },
     {
       "name": "Tripp",
-      "tickets": 1260,
+      "tickets": 1272,
       "image": "./imgs/tripp.jpg"
     },
     {
         "name": "Adam",
-        "tickets": 846,
+        "tickets": 852,
         "image": "./imgs/adam.jpg"
     }
   ]
